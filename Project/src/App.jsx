@@ -1,11 +1,10 @@
 import { useState } from 'react';
-import './app.css';
+import './App.css';
 import ProjectForm from './components/ProjectForm';
 import SearchBar from './components/SearchBar';
 import ProjectList from './components/ProjectList';
 
 function App() {
-  // We put the 3 examples directly into the starting state
   const [projects, setProjects] = useState([
   { id: 1, name: "E-commerce Website", category: "Web Development", image: "https://picsum.photos/id/1/300/200" },
   { id: 2, name: "Mobile Banking App", category: "Mobile App", image: "https://picsum.photos/id/2/300/200" },
